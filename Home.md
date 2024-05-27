@@ -50,60 +50,60 @@
 
 
 3) Внутри самого заявления используется карточка:
-`<div class="card mb-4">
-                        <div class="card-header d-flex justify-content-between align-items-center">
-    <h4 class="card-title mt-3 mb-1 flex-grow-1 ms-3">
-        <!-- NAME -->
-    </h4>
-    <div class="d-flex">
-        <button class="btn mt-2 me-2" onclick="saveCardContent(this)" title="Сохранить в файл">💾</button>
-        <button class="btn mt-2 copy-content-btn" onclick="copyCardContent(this)" title="Копировать">📑</button>
-    </div>
-</div>
-<div class="card-body">
-    <div class="card-text editable-content p-3" contenteditable="true">
-        <!-- APPLICATION -->
-    </div>
- </div>
-</div>` 
+> <div class="card mb-4">
+>                         <div class="card-header d-flex justify-content-between align-items-center">
+>     <h4 class="card-title mt-3 mb-1 flex-grow-1 ms-3">
+>         <!-- NAME -->
+>     </h4>
+>     <div class="d-flex">
+>         <button class="btn mt-2 me-2" onclick="saveCardContent(this)" title="Сохранить в файл">💾</button>
+>         <button class="btn mt-2 copy-content-btn" onclick="copyCardContent(this)" title="Копировать">📑</button>
+>     </div>
+> </div>
+> <div class="card-body">
+>     <div class="card-text editable-content p-3" contenteditable="true">
+>         <!-- APPLICATION -->
+>     </div>
+>  </div>
+> </div> 
 
 или **двойная карточка**:
-`    <div class="row">
-        <div class="col-6 d-flex align-items-stretch">
-            <div class="card mb-4">
-                <div class="card-header d-flex justify-content-between align-items-center">
-                    <h4 class="card-title mt-3 mb-1 flex-grow-1 ms-3">
-                        <!-- NAME -->
-                    </h4>
-                    <div class="d-flex">
-                        <button class="btn mt-2 me-2" onclick="saveCardContent(this)" title="Сохранить в файл">💾</button>
-                        <button class="btn mt-2 copy-content-btn" onclick="copyCardContent(this)" title="Копировать">📑</button>
-                    </div>
-                </div>
-                <div class="card-body">
-                    <div class="card-text editable-content p-3" contenteditable="true">
-                        <!-- APPLICATION -->
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="col-6 d-flex align-items-stretch">
-            <div class="card mb-4">
-                <div class="card-header d-flex justify-content-between align-items-center">
-                    <h4 class="card-title mt-3 mb-1 flex-grow-1 ms-3">
-                        <!-- NAME -->
-                    </h4>
-                    <div class="d-flex">
-                        <button class="btn mt-2 me-2" onclick="saveCardContent(this)" title="Сохранить в файл">💾</button>
-                        <button class="btn mt-2 copy-content-btn" onclick="copyCardContent(this)" title="Копировать">📑</button>
-                    </div>
-                </div>
-                <div class="card-body">
-                    <div class="card-text editable-content p-3" contenteditable="true">
-                        <!-- APPLICATION -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <br>`
+> <div class="row">
+>         <div class="col-6 d-flex align-items-stretch">
+>             <div class="card mb-4">
+>                 <div class="card-header d-flex justify-content-between align-items-center">
+>                     <h4 class="card-title mt-3 mb-1 flex-grow-1 ms-3">
+>                         <!-- NAME -->
+>                     </h4>
+>                     <div class="d-flex">
+>                         <button class="btn mt-2 me-2" onclick="saveCardContent(this)" title="Сохранить в файл">💾</button>
+>                         <button class="btn mt-2 copy-content-btn" onclick="copyCardContent(this)" title="Копировать">📑</button>
+>                     </div>
+>                 </div>
+>                 <div class="card-body">
+>                     <div class="card-text editable-content p-3" contenteditable="true">
+>                         <!-- APPLICATION -->
+>                     </div>
+>                 </div>
+>             </div>
+>         </div>
+>         <div class="col-6 d-flex align-items-stretch">
+>             <div class="card mb-4">
+>                 <div class="card-header d-flex justify-content-between align-items-center">
+>                     <h4 class="card-title mt-3 mb-1 flex-grow-1 ms-3">
+>                         <!-- NAME -->
+>                     </h4>
+>                     <div class="d-flex">
+>                         <button class="btn mt-2 me-2" onclick="saveCardContent(this)" title="Сохранить в файл">💾</button>
+>                         <button class="btn mt-2 copy-content-btn" onclick="copyCardContent(this)" title="Копировать">📑</button>
+>                     </div>
+>                 </div>
+>                 <div class="card-body">
+>                     <div class="card-text editable-content p-3" contenteditable="true">
+>                         <!-- APPLICATION -->
+>                     </div>
+>                 </div>
+>             </div>
+>         </div>
+>     </div>
+>     <br>
